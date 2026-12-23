@@ -2,6 +2,7 @@ package payin.commons.service
 
 import io.kotest.assertions.nondeterministic.eventually
 import io.kotest.matchers.string.shouldContain
+import io.kotest.matchers.string.shouldNotContain
 import kotlinx.coroutines.runBlocking
 import org.junit.jupiter.api.AfterAll
 import org.junit.jupiter.api.Test
@@ -42,6 +43,7 @@ class TelemetryIntegrationTest {
                     collector.logs shouldContain "http get /status"
                 }
             }
+            collector.logs shouldNotContain "security filterchain"
         }
     }
 
