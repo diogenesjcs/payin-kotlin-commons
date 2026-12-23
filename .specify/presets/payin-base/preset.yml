@@ -1,0 +1,45 @@
+schema_version: "1.0"
+
+preset:
+  id: "payin-base"
+  name: "Base da organização payin"
+  version: "1.0.0"
+  description: "Princípios, seções e foco de checklist para serviços de pagamento (ADR-0034)"
+  author: "plataforma payin"
+  repository: "https://gitlab.localtest.me/payin/platform/speckit-payin"
+  license: "MIT"
+
+requires:
+  speckit_version: ">=1.5.1,<2.0.0"
+
+provides:
+  templates:
+    - type: "template"
+      name: "constitution-template"
+      file: "templates/constitution-template.md"
+      description: "Princípios inegociáveis da organização"
+      strategy: "append"
+    - type: "template"
+      name: "spec-template"
+      file: "templates/spec-template.md"
+      description: "Casos de borda, eventos, métricas e dados pessoais"
+      strategy: "append"
+    - type: "template"
+      name: "plan-template"
+      file: "templates/plan-template.md"
+      description: "ADRs, contratos, streams, instrumentação e plano de testes"
+      strategy: "append"
+    - type: "template"
+      name: "tasks-template"
+      file: "templates/tasks-template.md"
+      description: "Tarefas obrigatórias de contrato, teste e métricas"
+      strategy: "append"
+    - type: "command"
+      name: "speckit.checklist"
+      file: "commands/speckit.checklist.md"
+      description: "Checklist com foco padrão em pagamentos"
+      strategy: "wrap"
+
+tags:
+  - "payments"
+  - "event-sourcing"

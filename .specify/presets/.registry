@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "presets": {
+    "payin-base": {
+      "version": "1.0.0",
+      "source": "local",
+      "manifest_hash": "sha256:3d3bb5456186867e5f8a8db73d7a604fca5c89cc7ad1d8c285e54c0581700232",
+      "enabled": true,
+      "priority": 10,
+      "registered_commands": {
+        "claude": [
+          "speckit.checklist"
+        ]
+      },
+      "registered_skills": {
+        "claude": [
+          "speckit-checklist"
+        ]
+      },
+      "installed_at": "2026-12-23T02:11:24.902575+00:00"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+include:
+  - project: payin/platform/ci-templates
+    ref: v1.0.1
+    file: /templates/kotlin-library.yml
